@@ -1,0 +1,30 @@
+[project]
+name = "langchain-project"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Hari-IyyN", email = "harishankar@iyyntechnology.com" }
+]
+requires-python = ">=3.11"
+dependencies = [
+    "dotenv>=0.9.9",
+    "langchain>=1.0.0",
+    "langchain-groq>=1.0.0",
+    "langgraph>=1.2.15",
+    "langgraph-checkpoint-sqlite>=3.1.2",
+    "notebook>=7.5.8",
+    "python-dotenv>=1.2.1",
+]
+
+[project.scripts]
+langchain = "langchain:main"
+
+[build-system]
+requires = ["uv_build>=0.13.0,<0.14.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "ipykernel>=6.31.0",
+]
