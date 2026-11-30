@@ -1001,11 +1001,19 @@ dependencies = [
     { name = "notebook" },
 ]
 
+[package.dev-dependencies]
+dev = [
+    { name = "ipykernel" },
+]
+
 [package.metadata]
 requires-dist = [
     { name = "langgraph", specifier = ">=1.2.24" },
     { name = "notebook", specifier = ">=7.6.5" },
 ]
+
+[package.metadata.requires-dev]
+dev = [{ name = "ipykernel", specifier = ">=7.4.0" }]
 
 [[package]]
 name = "langsmith"
