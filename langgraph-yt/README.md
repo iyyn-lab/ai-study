@@ -7,7 +7,7 @@
 git clone https://github.com/iyyn-lab/ai-study.git
 cd ai-study/langgraph-yt
 
-uv venv
+uv sync
 uv add --dev ipykernel
 ```
 
